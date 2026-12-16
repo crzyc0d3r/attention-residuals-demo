@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="892" height="529" viewBox="0 0 892 529" role="img" aria-labelledby="title description">
+  <title id="title">Attention over residual connections workflow from token embedding to attention_residuals.png</title>
+  <desc id="description">token embedding → standard residual h = h + f_l norm h. token embedding → full attention residual query attends over all previous layer outputs. token embedding → block attention residual sum inside blocks, attend across blocks. standard residual h = h + f_l norm h → metrics: carrier norm, fresh-contribution ratio, per-layer influence. full attention residual query attends over all previous layer outputs → metrics: carrier norm, fresh-contribution ratio, per-layer influence. block attention residual sum inside blocks, attend across blocks → metrics: carrier norm, fresh-contribution ratio, per-layer influence. metrics: carrier norm, fresh-contribution ratio, per-layer influence → attention_residuals.png + console tables.</desc>
+  <style>
+    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
+    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
+    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
+    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
+    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
+    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
+    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
+    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
+    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
+    @media(prefers-color-scheme:dark){
+      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
+      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
+    }
+  </style>
+  <defs>
+    <g id="i-bars" class="glyph"><path d="M7 5v36h36M15 32v-9m11 9V9m11 23V17" stroke-width="4"/></g>
+    <g id="i-check" class="glyph"><circle cx="24" cy="24" r="20"/><path d="m14 24 7 7 14-15"/></g>
+    <g id="i-doc" class="glyph"><path d="M10 4h19l9 9v31H10zM28 4v11h10M16 22h15M16 29h15M16 36h9"/></g>
+    <g id="i-search" class="glyph"><circle cx="20" cy="20" r="15"/><path d="M31 31l13 13M13 21l4 4 10-11"/></g>
+    <g id="i-stack" class="glyph"><path d="M3 14 24 4l21 10-21 10ZM3 24l21 10 21-10M3 34l21 10 21-10"/></g>
+    <g id="i-stop" class="glyph"><circle cx="24" cy="24" r="20"/><path d="m17 17 14 14m0-14L17 31"/></g>
+  </defs>
+  <rect x="1" y="1" width="890" height="527" rx="22" class="page"/>
+  <g transform="translate(26 26)">
+    <g class="gray"><path d="M322.33,68.4 C288.54,83.72 248.06,102.08 212,118.42" class="edge-bg"/><path d="M322.33,68.4 C288.54,83.72 248.06,102.08 212,118.42" class="edge"/><polygon class="arrow" points="213.91,121.52 203.04,122.49 210.93,114.95"/></g>
+    <g class="gray"><path d="M396,68.23 C396,77.6 396,88.1 396,98.59" class="edge-bg"/><path d="M396,68.23 C396,77.6 396,88.1 396,98.59" class="edge"/><polygon class="arrow" points="399.61,98.54 396,108.84 392.4,98.54"/></g>
+    <g class="gray"><path d="M476.01,68.4 C504.44,80.27 537.23,93.96 568.76,107.13" class="edge-bg"/><path d="M476.01,68.4 C504.44,80.27 537.23,93.96 568.76,107.13" class="edge"/><polygon class="arrow" points="569.97,103.72 578.08,111.01 567.19,110.37"/></g>
+    <g class="gray"><path d="M190.67,200.99 C220.3,216.07 255.08,233.77 287.5,250.27" class="edge-bg"/><path d="M190.67,200.99 C220.3,216.07 255.08,233.77 287.5,250.27" class="edge"/><polygon class="arrow" points="288.74,246.86 296.29,254.75 285.47,253.29"/></g>
+    <g class="gray"><path d="M396,212.37 C396,222.07 396,232.39 396,242.49" class="edge-bg"/><path d="M396,212.37 C396,222.07 396,232.39 396,242.49" class="edge"/><polygon class="arrow" points="399.61,242.3 396,252.6 392.4,242.3"/></g>
+    <g class="gray"><path d="M594.72,212.37 C568.42,224.69 540,238.01 513.11,250.61" class="edge-bg"/><path d="M594.72,212.37 C568.42,224.69 540,238.01 513.11,250.61" class="edge"/><polygon class="arrow" points="514.89,253.76 504.03,254.87 511.83,247.23"/></g>
+    <g class="gray"><path d="M396,356.46 C396,366.28 396,376.62 396,386.52" class="edge-bg"/><path d="M396,356.46 C396,366.28 396,376.62 396,386.52" class="edge"/><polygon class="arrow" points="399.61,386.35 396,396.65 392.4,386.35"/></g>
+    <g class="ink"><rect class="node" x="280.5" y="0" width="231" height="68" rx="14"/><circle class="well" cx="311.5" cy="34" r="20"/><use xlink:href="#i-doc" transform="translate(298.3,20.8) scale(.55)"/><text x="417" y="40" class="main">token embedding</text></g>
+    <g class="blue"><rect class="node" x="0" y="124.5" width="234" height="76" rx="14"/><circle class="well" cx="31" cy="162.5" r="20"/><use xlink:href="#i-stack" transform="translate(17.8,149.3) scale(.55)"/><text x="138" y="157" class="main">standard residual</text><text x="138" y="180" class="sub">h = h + f_l norm h</text></g>
+    <g class="blue"><rect class="node" x="261" y="113" width="270" height="99" rx="14"/><circle class="well" cx="292" cy="162.5" r="20"/><use xlink:href="#i-search" transform="translate(278.8,149.3) scale(.55)"/><text x="417" y="145.5" class="main">full attention residual</text><text x="417" y="168.5" class="sub">query attends over all</text><text x="417" y="191.5" class="sub">previous layer outputs</text></g>
+    <g class="red"><rect class="node" x="558.5" y="113" width="281" height="99" rx="14"/><circle class="well" cx="589.5" cy="162.5" r="20"/><use xlink:href="#i-stop" transform="translate(576.3,149.3) scale(.55)"/><text x="720" y="145.5" class="main">block attention residual</text><text x="720" y="168.5" class="sub">sum inside blocks,</text><text x="720" y="191.5" class="sub">attend across blocks</text></g>
+    <g class="green"><rect class="node" x="253.5" y="257" width="285" height="99" rx="14"/><circle class="well" cx="284.5" cy="306.5" r="20"/><use xlink:href="#i-bars" transform="translate(271.3,293.3) scale(.55)"/><text x="417" y="289.5" class="main">metrics: carrier norm,</text><text x="417" y="312.5" class="sub">fresh-contribution ratio,</text><text x="417" y="335.5" class="sub">per-layer influence</text></g>
+    <g class="ink"><rect class="node" x="256.5" y="401" width="279" height="76" rx="14"/><circle class="well" cx="287.5" cy="439" r="20"/><use xlink:href="#i-check" transform="translate(274.3,425.8) scale(.55)"/><text x="417" y="433.5" class="main">attention_residuals.png</text><text x="417" y="456.5" class="sub">+ console tables</text></g>
+  </g>
+</svg>
