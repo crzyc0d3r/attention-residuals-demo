@@ -1,4 +1,4 @@
-# attention-residuals-demo
+# Attention over residual connections
 
 A small numpy experiment comparing three ways to aggregate layer outputs in a
 deep residual stream:
@@ -51,16 +51,7 @@ This repo does not train anything. It isolates the *aggregation rule* using a
 
 ## How the schemes relate
 
-```mermaid
-flowchart LR
-    E[token embedding] --> A[standard residual\nh = h + f_l norm h]
-    E --> B[full attention residual\nquery attends over all\nprevious layer outputs]
-    E --> C[block attention residual\nsum inside blocks,\nattend across blocks]
-    A --> M[metrics: carrier norm,\nfresh-contribution ratio,\nper-layer influence]
-    B --> M
-    C --> M
-    M --> P[attention_residuals.png\n+ console tables]
-```
+![Attention over residual connections workflow from token embedding to attention_residuals.png](docs/architecture.svg)
 
 ## Run it
 
@@ -73,7 +64,7 @@ python demo.py --depth 96 --dim 128 --block-size 8 --seed 3
 
 Expected behaviour: the standard-residual carrier norm climbs steadily with
 depth while both attention variants stay flat, and the per-layer influence
-curve for standard residuals decays roughly like 1/sqrt(layer) while attention
+curve for standard residuals decays roughly like $`1/\sqrt{L}`$ at depth $`L`$ while attention
 residuals distribute influence according to the softmax weights.
 
 ## Upstream
