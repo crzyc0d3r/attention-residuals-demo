@@ -15,7 +15,7 @@ deep residual stream:
    a block, and attention combines representations *across* blocks. The raw
    embedding stays available as a separate source, so any layer can reach back
    to the original input. Memory/communication cost drops from
-   O(num_layers) to O(num_blocks).
+   $`O(L)`$ for $`L`$ layers to $`O(B)`$ for $`B`$ blocks.
 
 ## Why this matters
 
